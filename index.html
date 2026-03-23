@@ -3,42 +3,188 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jeffery Butler</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
-      background: #0f0f0f;
-      color: #f0f0f0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .container {
-      text-align: center;
-      padding: 2rem;
-    }
-    h1 {
-      font-size: 3rem;
-      font-weight: 700;
-      margin-bottom: 1rem;
-      letter-spacing: -0.02em;
-    }
-    p {
-      font-size: 1.25rem;
-      color: #aaa;
-    }
-  </style>
+  <title>Jeffery Butler — Business Analytics &amp; Fintech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/stylesheet.css" />
 </head>
 <body>
-  <div class="container">
-    <h1>Jeffery Butler</h1>
-    <p>Coming soon.</p>
-  </div>
+
+  <header class="site-header">
+    <nav aria-label="Main navigation">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="hero" aria-label="Introduction">
+      <div class="container hero-inner">
+        <img
+          src="images/headshot.png"
+          alt="Professional headshot of Jeffery Butler"
+          class="hero-photo"
+          width="160"
+          height="160"
+        />
+        <div class="hero-text">
+          <h1>Jeffery Butler</h1>
+          <p class="tagline">Business Analytics student bridging finance and technology.</p>
+          <a
+            href="https://www.linkedin.com/in/jeffery-butler-b27593332"
+            class="btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Connect on LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading">About</h2>
+        <p>
+          I am a junior at the University of Iowa's Tippie College of Business pursuing a
+          Bachelor of Business Administration in Business Analytics and Information Systems,
+          with an expected graduation of May 2027. I maintain a 3.73 GPA, am enrolled in
+          the Honors Program, and have earned Dean's List recognition for four semesters.
+        </p>
+        <p>
+          I am targeting full-time roles in the fintech industry upon graduation, with a
+          focus on analytics. My goal is to bridge the gap between financial insight and
+          data-driven decision-making at the intersection of finance and technology.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading">Skills</h2>
+
+        <div class="skills-group">
+          <h3>Data &amp; Analytics</h3>
+          <ul class="skill-tags" aria-label="Data and analytics skills">
+            <li class="skill-tag skill-tag--accent">Power BI</li>
+            <li class="skill-tag skill-tag--accent">Python</li>
+            <li class="skill-tag skill-tag--accent">SQL</li>
+            <li class="skill-tag skill-tag--accent">Microsoft Excel</li>
+            <li class="skill-tag skill-tag--accent">Microsoft Access</li>
+          </ul>
+        </div>
+
+        <div class="skills-group">
+          <h3>Productivity &amp; Presentation</h3>
+          <ul class="skill-tags" aria-label="Productivity and presentation skills">
+            <li class="skill-tag skill-tag--secondary">Microsoft PowerPoint</li>
+          </ul>
+        </div>
+
+        <div class="skills-group">
+          <h3>Certifications</h3>
+          <ul class="skill-tags" aria-label="Certifications">
+            <li class="skill-tag skill-tag--secondary">Microsoft Azure Fundamentals</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="project-grid">
+
+          <article class="project-card" aria-label="NFP Power BI Financial Dashboard project">
+            <div class="project-meta">
+              <span class="project-tool">Power BI</span>
+              <span class="project-context">Financial Analyst Intern · NFP an Aon Company · Summer 2025</span>
+            </div>
+            <h3>NFP Power BI Financial Dashboard</h3>
+            <p>
+              Built interactive Power BI dashboards to visualize firm acquisitions and track
+              revenue performance by entity. Forecasted future cash flows for 10+ completed
+              and prospective deals valued at over $50M in aggregate, providing leadership
+              with actionable financial intelligence.
+            </p>
+          </article>
+
+          <article class="project-card" aria-label="FMA Member Growth Initiative project">
+            <div class="project-meta">
+              <span class="project-tool">Data-Driven Strategy</span>
+              <span class="project-context">Financial Management Association · Sept 2023–Present</span>
+            </div>
+            <h3>FMA Member Growth Initiative</h3>
+            <p>
+              Led a data-informed outreach and peer engagement strategy for the Financial
+              Management Association chapter at the University of Iowa. The initiative drove
+              a 30% increase in active membership, adding 40 engaged members to the chapter.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading">Contact</h2>
+        <p class="contact-intro">Interested in connecting? Reach out on LinkedIn or by email.</p>
+        <ul class="contact-links" aria-label="Contact links">
+          <li>
+            <a
+              href="https://www.linkedin.com/in/jeffery-butler-b27593332"
+              class="contact-badge contact-badge--primary"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Connect with Jeffery Butler on LinkedIn"
+            >
+              <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/BuddyButler15"
+              class="contact-badge"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Jeffery Butler's GitHub profile"
+            >
+              <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+              </svg>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a
+              href="mailto:jeffbutler@uiowa.edu"
+              class="contact-badge"
+              aria-label="Send an email to Jeffery Butler"
+            >
+              <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              jeffbutler@uiowa.edu
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Jeffery Butler</p>
+    </div>
+  </footer>
+
 </body>
 </html>
